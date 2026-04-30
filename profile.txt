@@ -1,3 +1,4 @@
 Nama: Mika'il Giovanni Mofsol Muhammad
 Kelas: LL01
 Hobi: Olahraga
+Skill: Git dasar
